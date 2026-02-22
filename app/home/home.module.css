@@ -1,0 +1,40 @@
+.bgWrap {
+    position: fixed;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    z-index: -1;
+}
+
+.bgHeader {
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center; /* centers text horizontally */
+    margin-top: 0px;   /* adjust spacing below paragraph */
+    margin-bottom: 0%;
+}
+
+.bgHeader h1 {
+    margin: 0; /* remove default margin of h1 */
+}
+
+.bg {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.bgText {
+    position: absolute;
+    top: 25%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.p {
+    margin-bottom: 8px;   /* or whatever looks good */
+}
